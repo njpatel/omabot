@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Archived.** I no longer maintain this project.
+>
+> [Oposse](https://github.com/Telep-IO/oposse) builds on Omabot and shows your Grok Bot roster in the Omarchy bar. It also supports Muse and ChatGPT Dots. Check its setup notes first, as it can install and start the desktop apps for you.
+
 <img src="assets/title.png" alt="Omabot" width="932">
 
 <!--
